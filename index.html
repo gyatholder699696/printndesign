@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Print N Design | Premium Printing & Signage</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#0F172A',
+                            50: '#f0f9ff', 100: '#e0f2fe', 200: '#bae6fd', 300: '#7dd3fc', 
+                            400: '#38bdf8', 500: '#0ea5e9', 600: '#0284c7', 700: '#0369a1', 
+                            800: '#075985', 900: '#0c4a6e', 950: '#082f49'
+                        },
+                        accent: {
+                            DEFAULT: '#F59E0B',
+                            hover: '#D97706',
+                            active: '#B45309'
+                        },
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#F3E5AB',
+                            dark: '#AA8C2C'
+                        },
+                        neutral: {
+                            DEFAULT: '#0F172A',
+                            light: '#F8FAFC',
+                            muted: '#94A3B8',
+                            subtle: '#E2E8F0'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ["'DM Serif Display'", 'serif'],
+                        body: ["'Inter'", 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 20px 40px -15px rgba(0,0,0,0.1)',
+                        'deep': '0 35px 60px -15px rgba(0,0,0,0.25)',
+                        'glow': '0 0 60px -15px rgba(245,158,11,0.3)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom UI Patterns from Phase 1 */
+        body { background-color: #F8FAFC; }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 20px 40px -15px rgba(0,0,0,0.1);
+        }
+
+        /* 3D Tilt Simulation (CSS fallback for static file) */
+        .tilt-hero {
+            transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        .tilt-hero:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 35px 60px -15px rgba(0,0,0,0.25);
+        }
+    </style>
+</head>
+<body class="font-body text-primary antialiased">
+
+    <nav class="fixed w-full z-50 glass-card">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="font-heading text-2xl font-bold tracking-tight text-primary">Print N Design</div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#services" class="hover:text-accent transition-colors">Services</a>
+                <a href="#portfolio" class="hover:text-accent transition-colors">Portfolio</a>
+                <a href="#quote" class="hover:text-accent transition-colors">Get a Quote</a>
+            </div>
+            <button class="bg-primary text-white px-6 py-2 rounded-lg text-sm font-medium hover:bg-neutral-800 transition-all shadow-soft">
+                Contact Us
+            </button>
+        </div>
+    </nav>
+
+    <section class="pt-40 pb-24 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="font-heading text-6xl md:text-8xl text-primary leading-tight mb-6 tracking-tight">
+                Premium Branding <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold to-accent">Engineered for Impact.</span>
+            </h1>
+            <p class="text-neutral-muted text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+                Elevate your physical presence with high-fidelity signage, bespoke stickers, and architectural vehicle wraps.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button class="bg-accent text-white px-8 py-4 rounded-xl font-medium hover:bg-accent-hover transition-colors shadow-glow">
+                    Start Your Project
+                </button>
+                <button class="glass-card text-primary px-8 py-4 rounded-xl font-medium hover:bg-white transition-colors">
+                    View Portfolio
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="font-heading text-4xl mb-12 text-primary">Our Expertise</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="md:col-span-2 glass-card rounded-[32px] p-10 tilt-hero bg-gradient-to-br from-neutral-light to-white">
+                    <h3 class="font-heading text-3xl mb-4">Architectural Signage</h3>
+                    <p class="text-neutral-muted mb-6 max-w-md">Premium indoor and outdoor signage solutions built with industrial-grade materials for lasting impact.</p>
+                    <div class="h-48 rounded-[16px] bg-neutral-subtle w-full flex items-center justify-center text-neutral-muted">[Project Image Placeholder]</div>
+                </div>
+
+                <div class="glass-card rounded-[32px] p-10 tilt-hero bg-primary text-white">
+                    <h3 class="font-heading text-2xl mb-4 text-gold">Custom Stickers</h3>
+                    <p class="text-neutral-muted mb-6">Precision die-cut stickers for packaging, branding, and promotional distribution.</p>
+                    <div class="h-32 rounded-[16px] bg-neutral-800 w-full"></div>
+                </div>
+
+                <div class="glass-card rounded-[32px] p-10 tilt-hero">
+                    <h3 class="font-heading text-2xl mb-4">Vehicle Wraps</h3>
+                    <p class="text-neutral-muted">Transform your commercial fleet into mobile billboards with high-durability vinyl wraps.</p>
+                </div>
+
+                <div class="md:col-span-2 glass-card rounded-[32px] p-10 tilt-hero flex items-center justify-between">
+                    <div>
+                        <h3 class="font-heading text-2xl mb-2">Ready to transform your brand?</h3>
+                        <p class="text-neutral-muted">Get a tailored quote for your business within 24 hours.</p>
+                    </div>
+                    <button class="bg-primary text-white px-6 py-3 rounded-xl hover:bg-neutral-800 transition-colors">
+                        Get Quote →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-primary text-white py-12 px-6 border-t border-neutral-800">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="font-heading text-2xl text-gold">Print N Design</div>
+            <div class="text-sm text-neutral-muted">© 2026 Print N Design. All rights reserved.</div>
+        </div>
+    </footer>
+
+</body>
+</html>
